@@ -1,0 +1,26 @@
+/* Estilo geral da página*/
+body{
+    background-color: #9C9494;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*Estilo do título*/
+.h1{
+    background-color: #6B568F;
+}
+
+/*Estilo do subtítulo*/
+.h2{
+    background-color: #8F5685;
+}
+
+.paragrafo1{
+    font-size: 20px;
+}
+
+.destaque{
+    background-color: #36396E;
+    font-weight: bold;
+    font-size: 50px;
+}
+
